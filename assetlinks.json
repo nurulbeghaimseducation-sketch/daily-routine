@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nurulbeghaimseducation_sketch.twa",
+        "sha256_cert_fingerprints": ["21:B7:7E:04:59:9B:36:FB:5E:55:9D:E6:D9:69:71:12:43:BA:D1:93:99:3C:B8:9C:71:4F:35:99:95:C5:D7:FF"]
+      }
+    }]
